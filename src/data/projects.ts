@@ -24,6 +24,20 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'bible-giljabi',
+    title: '성경 길잡이',
+    summary: '성경 66권을 읽고 40개 레슨, 지도, 퀴즈와 복습 카드로 익히는 학습 앱.',
+    description:
+      '개역한글 성경 66권 읽기와 통독 계획, 이야기 레슨 40개, 책별 요약, 배경 지식 28개를 담은 개인 학습 앱. 성경의 장소와 여정을 지도에서 보고 연대표와 인물 관계를 탐색한다. 사전 질문과 학습 후 퀴즈의 결과를 비교하고, 틀린 문제를 간격 반복 카드로 복습할 수 있다. 암송 연습과 여섯 가지 게임을 제공하며 진도와 복습 일정은 기기에 저장된다.',
+    useFor: '성경의 큰 흐름과 역사, 지리 배경을 읽기와 문제 풀이로 함께 익히고 싶을 때',
+    category: '학습·해석',
+    tech: ['Vanilla JS', 'Leaflet', 'Service Worker', 'Cloudflare Pages'],
+    live: 'https://bible-giljabi.pages.dev/',
+    thumbnail: 'bible-giljabi-cover.svg',
+    thumbnailAlt: '펼친 책과 위치 표시, 연결된 복습 카드를 표현한 설명용 도형',
+    date: '2026-11',
+  },
+  {
     id: 'g2-docs-ko',
     title: 'Even G2 개발자 문서',
     summary: 'Even G2 스마트 안경 개발자 문서 48쪽을 한국어로 읽고 문제로 익히는 학습판.',
