@@ -24,6 +24,20 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'fem-giljabi',
+    title: '구조해석 길잡이',
+    summary: '힘과 응력부터 Abaqus 실습까지 37단원을 그림과 퀴즈로 익히는 학습 앱.',
+    description:
+      'FEM 구조해석 업무를 시작하기 전에 필요한 내용을 기초부터 순서대로 담은 개인 학습 앱. 힘과 변형 기초, 재료역학 핵심, FEM 원리, 모델링 실무, Abaqus 실습, 선형 응용(열응력, 모드 해석, 서브모델링)의 6부 37단원으로 이루어져 있고 비선형 해석은 다루지 않는다. 단원마다 손계산 예제와 슬라이더로 값을 바꿔 보는 도해 39개가 들어 있으며, 해석 결과 그림은 Abaqus 2025 Learning Edition으로 실제로 풀어 손계산과 대조했다. 단원 앞뒤의 퀴즈로 배우기 전과 후를 비교하고 간격 반복 카드로 복습한다. 진도와 기록은 기기에 저장되고, 휴대폰과 데스크톱 화면을 따로 설계했다.',
+    useFor: '구조해석 업무를 앞두고 재료역학과 FEM 원리, Abaqus 사용법을 처음부터 차례로 익히고 싶을 때',
+    category: '학습·해석',
+    tech: ['Vanilla JS', 'SVG 도해', 'Abaqus 2025 검증', 'Service Worker', 'Cloudflare Pages'],
+    live: 'https://fem-giljabi.pages.dev/',
+    thumbnail: 'fem-giljabi-cover.svg',
+    thumbnailAlt: '벽에 고정된 외팔보가 끝의 하중으로 휘고 요소로 나뉜 모습을 표현한 설명용 도형',
+    date: '2026-12',
+  },
+  {
     id: 'bible-giljabi',
     title: '성경 길잡이',
     summary: '성경 66권을 읽고 1,189장 각각의 해설과 퀴즈로 익히는 학습 앱.',

@@ -34,6 +34,8 @@ covers['morocco-egypt-trip'] = '<circle cx="455" cy="112" r="26"/><path d="M110 
 
 covers['g2-docs-ko'] = '<rect x="118" y="120" width="170" height="112" rx="34"/><rect x="352" y="120" width="170" height="112" rx="34"/><path d="M288 164q32-22 64 0M118 150 78 132m444 18 40-18"/><path d="M150 158h74m-74 24h106m-106 24h58m176-48h74m-74 24h106m-106 24h58" stroke="#354a5d"/>';
 
+covers['fem-giljabi'] = '<path d="M150 150h340v44H150" stroke="#354a5d" stroke-dasharray="6 8"/><path d="M150 150L209 152L267 159L325 169L382 182L439 197L496 212L484 256L427 241L371 226L315 213L260 203L205 196L150 194z" fill="#1d2935"/><path d="M209 152L205 196M267 159L260 203M325 169L315 213M382 182L371 226M439 197L427 241" stroke-width="2"/><path d="M150 96v160"/><path d="M150 112l-22 22m22 10-22 22m22 10-22 22m22 10-22 22m22 10-22 22" stroke="#354a5d"/><path d="M490 120v74m-13-16 13 16 13-16"/><g fill="#9ac7ef" stroke="none"><circle cx="150" cy="150" r="4.5"/><circle cx="150" cy="194" r="4.5"/><circle cx="209" cy="152" r="4.5"/><circle cx="205" cy="196" r="4.5"/><circle cx="267" cy="159" r="4.5"/><circle cx="260" cy="203" r="4.5"/><circle cx="325" cy="169" r="4.5"/><circle cx="315" cy="213" r="4.5"/><circle cx="382" cy="182" r="4.5"/><circle cx="371" cy="226" r="4.5"/><circle cx="439" cy="197" r="4.5"/><circle cx="427" cy="241" r="4.5"/><circle cx="496" cy="212" r="4.5"/><circle cx="484" cy="256" r="4.5"/></g>';
+
 await mkdir('public/thumbs', { recursive: true });
 for (const [id, drawing] of Object.entries(covers)) {
   await writeFile(`public/thumbs/${id}-cover.svg`, frame(drawing));

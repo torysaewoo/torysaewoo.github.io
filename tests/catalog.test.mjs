@@ -72,7 +72,7 @@ test('search is case-insensitive, trims whitespace and combines words', () => {
   assert.equal(query('#featured').hidden, true);
   assert.equal(query('#result-count').textContent, `${total}개 중 1개`);
   search('ＡＢＡＱＵＳ');
-  assert.deepEqual(visible().map((card) => card.dataset.project), ['fem-academy']);
+  assert.deepEqual(visible().map((card) => card.dataset.project), ['fem-giljabi', 'fem-academy']);
 });
 
 test('category and search intersect; clear preserves category', () => {
