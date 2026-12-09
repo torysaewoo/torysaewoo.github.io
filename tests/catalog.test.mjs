@@ -89,7 +89,7 @@ test('category and search intersect; clear preserves category', () => {
 
 test('no results resets query, category, count, shortcuts and focus', () => {
   const { query, search, visible, document } = setup();
-  query('[data-filter="게임·실험"]').click();
+  query('[data-filter="업무·생활"]').click();
   search('찾을수없는도구');
   assert.equal(visible().length, 0);
   assert.equal(query('#empty-state').hidden, false);

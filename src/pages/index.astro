@@ -4,7 +4,7 @@ import ProjectCard from '../components/ProjectCard.astro';
 import { projects, type Category } from '../data/projects';
 const sorted = [...projects].sort((a, b) => b.date.localeCompare(a.date));
 const featured = projects.filter((p) => p.featured).sort((a, b) => a.featured! - b.featured!).slice(0, 3);
-const categories: Category[] = ['학습·해석', '데이터·분석', '업무·생활', '게임·실험'];
+const categories = (['학습·해석', '데이터·분석', '업무·생활', '게임·실험'] as Category[]).filter((category) => projects.some((p) => p.category === category));
 ---
 <Base title="KSY — Projects & Experiments">
   <a class="skip-link" href="#projects">프로젝트 목록으로 건너뛰기</a>
