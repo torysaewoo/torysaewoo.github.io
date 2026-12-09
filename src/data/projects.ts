@@ -24,6 +24,34 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'warpage-ccx-learn',
+    title: 'Warpage 해석 학습',
+    summary: 'DDR5 패키지가 리플로 온도에서 휘는 양을 CalculiX와 Abaqus로 푸는 과정을 배우는 앱.',
+    description:
+      '78볼 FBGA 패키지 단품이 25~260°C에서 얼마나 휘는지를 실제로 풀어 본 해석을 여덟 단원으로 따라가는 학습 앱. warpage의 정의와 JEITA ED-7306의 크기, 부호 규칙에서 시작해 CTE 불일치가 곡률이 되는 원리, Tg와 무응력 온도, 경화 수축 같은 재료 모델, CalculiX 입력 작성, Timoshenko 식과 메시 수렴을 쓴 검증, 온도별 결과, 22개 사례 민감도, Abaqus 교차 검증까지 다룬다. 단원마다 그림과 값을 바꿔 보는 위젯, 사전 퀴즈와 학습 후 퀴즈, 간격 반복 카드가 있고 진도는 기기에 저장된다. 물성은 문헌 대표값이고 탄성 해석이라 실측과 비교한 결과는 아니다.',
+    useFor: '패키지 warpage 해석을 처음부터 끝까지 한 번 따라가며 모델링 선택과 검증 방법을 익히고 싶을 때',
+    category: '학습·해석',
+    tech: ['CalculiX', 'Abaqus', 'Python', 'Vanilla JS', 'Cloudflare Pages'],
+    live: 'https://warpage-ccx-learn.pages.dev/',
+    thumbnail: 'warpage-ccx-learn-cover.svg',
+    thumbnailAlt: '온도가 오르면서 warpage가 음수에서 0을 지나 양수로 바뀌는 곡선을 표현한 설명용 도형',
+    date: '2026-12',
+  },
+  {
+    id: 'blr-ccx-learn',
+    title: 'BLR 해석 학습',
+    summary: 'DDR5 모듈의 솔더 접합부 온도 사이클 수명 해석을 CalculiX와 Abaqus로 배우는 앱.',
+    description:
+      '모듈에 실장된 78볼 FBGA DRAM의 보드 레벨 신뢰성(온도 사이클) 해석을 아홉 단원으로 따라가는 학습 앱. BLR과 온도 사이클 시험의 뜻, 솔더 크리프와 수명 모델, 유한요소법과 CalculiX 입력, 패키지와 보드 모델, 전단 셀 검증, 전체 모델, 부분 모델, 결과 검증, 같은 문제를 Abaqus로 푼 교차 검증을 순서대로 다룬다. 단원마다 그림과 값을 바꿔 보는 위젯, 사전 퀴즈와 학습 후 퀴즈, 간격 반복 카드가 있고 진도는 기기에 저장된다. 물성과 치수는 문헌 대표값이라 실제 제품의 수명 예측은 아니다.',
+    useFor: '솔더 접합부 수명 해석의 흐름과 크리프, 부분 모델, 검증 방법을 실제 해석 예로 익히고 싶을 때',
+    category: '학습·해석',
+    tech: ['CalculiX', 'Abaqus', 'Python', 'Vanilla JS', 'Cloudflare Pages'],
+    live: 'https://blr-ccx-learn.pages.dev/',
+    thumbnail: 'blr-ccx-learn-cover.svg',
+    thumbnailAlt: '보드 위 패키지를 잇는 솔더볼 가운데 모서리 볼이 전단으로 기울어진 모습을 표현한 설명용 도형',
+    date: '2026-12',
+  },
+  {
     id: 'pkg-reliability-lab',
     title: 'Package Reliability Lab',
     summary: '반도체 패키지의 휨, 솔더, 칩 크랙, 박리를 3D 시뮬레이터로 만져 보며 익히는 학습 앱.',

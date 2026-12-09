@@ -38,6 +38,10 @@ covers['fem-giljabi'] = '<path d="M150 150h340v44H150" stroke="#354a5d" stroke-d
 
 covers['pkg-reliability-lab'] = '<path d="M150 150h340" stroke="#354a5d" stroke-dasharray="6 8"/><path d="M170 150Q320 215 470 150L470 172Q320 237 170 172z" fill="#1d2935"/><path d="M170 172Q320 237 470 172L470 190Q320 255 170 190z"/><path d="M150 262h340" stroke="#354a5d"/><g fill="#9ac7ef" stroke="none"><circle cx="200" cy="212" r="7"/><circle cx="260" cy="227" r="7"/><circle cx="320" cy="232" r="7"/><circle cx="380" cy="227" r="7"/><circle cx="440" cy="212" r="7"/></g><path d="M320 96v40m-11-14 11 14 11-14"/>';
 
+covers['warpage-ccx-learn'] = '<path d="M140 80v200h370" stroke="#354a5d"/><path d="M140 196h370" stroke="#354a5d" stroke-dasharray="6 8"/><path d="M165 250C250 248 290 246 320 232C360 212 372 196 392 186C430 168 460 160 495 154"/><g fill="#9ac7ef" stroke="none"><circle cx="165" cy="250" r="5.5"/><circle cx="245" cy="248" r="5.5"/><circle cx="320" cy="232" r="5.5"/><circle cx="376" cy="196" r="5.5"/><circle cx="436" cy="168" r="5.5"/><circle cx="495" cy="154" r="5.5"/></g><path d="M176 150Q226 178 276 150" stroke-width="5"/><path d="M400 262Q450 234 500 262" stroke-width="5"/>';
+
+covers['blr-ccx-learn'] = '<rect x="170" y="104" width="300" height="52" rx="6" fill="#1d2935"/><rect x="120" y="212" width="400" height="36" rx="4"/><path d="M130 268h380" stroke="#354a5d"/><g stroke="#354a5d"><ellipse cx="270" cy="184" rx="24" ry="27"/><ellipse cx="320" cy="184" rx="24" ry="27"/><ellipse cx="370" cy="184" rx="24" ry="27"/></g><path d="M194 157C172 168 176 200 206 211h40C262 200 252 168 234 157z" fill="#9ac7ef" stroke="none"/><path d="M406 157C388 168 378 200 394 211h40C464 200 468 168 446 157z" fill="#9ac7ef" stroke="none"/><path d="M250 80h-70m16-12-16 12 16 12M390 80h70m-16-12 16 12-16 12"/>';
+
 await mkdir('public/thumbs', { recursive: true });
 for (const [id, drawing] of Object.entries(covers)) {
   await writeFile(`public/thumbs/${id}-cover.svg`, frame(drawing));
