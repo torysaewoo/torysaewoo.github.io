@@ -24,6 +24,20 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'pkg-reliability-lab',
+    title: 'Package Reliability Lab',
+    summary: '반도체 패키지의 휨, 솔더, 칩 크랙, 박리를 3D 시뮬레이터로 만져 보며 익히는 학습 앱.',
+    description:
+      '반도체 패키지 신뢰성 해석의 주요 파괴 모드를 브라우저에서 실시간 3D로 익히는 학습 사이트. Warpage, 열응력, 솔더 접합부 수명, 칩 크랙, 계면 박리와 팝콘, TSV와 마이크로범프의 여섯 모듈과 HBM, GPU 패키지 구조 해부 모듈로 이루어진다. 모듈마다 물리 원리, 슬라이더로 설계값을 바꾸는 시뮬레이터, 해석 프로세스 5단계, 퀴즈와 설계 미션의 네 탭을 따라가며, 수식마다 일상 비유 풀이가 붙어 있다. 리플로우 불량의 원인을 증거 수집과 비교 실험으로 찾아 보고서로 내는 10분 수사 체험과 인쇄용 수식 치트시트도 들어 있다. 교육용 근사 모델이라 경향은 맞지만 절대값은 실제 해석과 다를 수 있다. 진도는 기기에 저장된다.',
+    useFor: '패키지 휨, 솔더 수명, 칩 강도, 박리 같은 신뢰성 개념을 설계값을 바꿔 가며 직관으로 잡고 싶을 때',
+    category: '학습·해석',
+    tech: ['Three.js', 'Vanilla JS', 'Classical Laminate Theory', 'Cloudflare Pages'],
+    live: 'https://pkg-reliability-lab.pages.dev/',
+    thumbnail: 'pkg-reliability-lab-cover.svg',
+    thumbnailAlt: '두 층 패키지가 아래로 볼록하게 휘고 그 밑에 솔더볼이 놓인 모습을 표현한 설명용 도형',
+    date: '2026-12',
+  },
+  {
     id: 'fem-giljabi',
     title: 'FEA Casebook',
     summary: '반도체 패키지 해석 사건 6개를 먼저 예측하고 Abaqus 결과로 확인하는 학습 앱.',
