@@ -40,6 +40,8 @@ covers['warpage-ccx-learn'] = '<path d="M140 80v200h370" stroke="#354a5d"/><path
 
 covers['blr-ccx-learn'] = '<rect x="170" y="104" width="300" height="52" rx="6" fill="#1d2935"/><rect x="120" y="212" width="400" height="36" rx="4"/><path d="M130 268h380" stroke="#354a5d"/><g stroke="#354a5d"><ellipse cx="270" cy="184" rx="24" ry="27"/><ellipse cx="320" cy="184" rx="24" ry="27"/><ellipse cx="370" cy="184" rx="24" ry="27"/></g><path d="M194 157C172 168 176 200 206 211h40C262 200 252 168 234 157z" fill="#9ac7ef" stroke="none"/><path d="M406 157C388 168 378 200 394 211h40C464 200 468 168 446 157z" fill="#9ac7ef" stroke="none"/><path d="M250 80h-70m16-12-16 12 16 12M390 80h70m-16-12 16 12-16 12"/>';
 
+covers['mech-anki'] = '<rect x="250" y="84" width="230" height="150" rx="14" stroke="#354a5d"/><path d="M424 112h30m-30 22h18" stroke="#354a5d"/><rect x="160" y="126" width="230" height="150" rx="14" fill="#1d2935"/><path d="M192 250 226 178C258 166 300 158 360 156"/><g fill="#9ac7ef" stroke="none"><circle cx="226" cy="178" r="5.5"/><circle cx="360" cy="156" r="5.5"/></g><path d="M192 250h166" stroke="#354a5d"/>';
+
 await mkdir('public/thumbs', { recursive: true });
 for (const [id, drawing] of Object.entries(covers)) {
   await writeFile(`public/thumbs/${id}-cover.svg`, frame(drawing));

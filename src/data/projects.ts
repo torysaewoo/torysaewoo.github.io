@@ -24,6 +24,20 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'mech-anki',
+    title: '재료역학 한입',
+    summary: '응력, 변형률, CTE, 점탄성, 크리프 같은 해석 기초 용어를 짧은 레슨과 복습 카드로 익히는 앱.',
+    description:
+      '구조 해석에 필요한 재료역학 기초 용어를 열 단원으로 익히는 학습 앱. 시그마, 엡실론 같은 기호 읽기에서 시작해 응력과 변형률, 탄성, 변형 에너지, 열변형과 열응력, 소성, 점탄성, 크리프와 응력 완화, 피로와 수명, 해석 기초 용어를 다룬다. 단원은 길처럼 이어진 짧은 레슨으로 나뉘고, 한 개념을 정의, 단위, 그래프 읽기, 계산, 구분, 상황 판단의 여러 각도로 묻는다. 모어 원, 응력-변형률 곡선, 바이메탈, 스프링-대시포트 모델, 반복 하중은 슬라이더로 값을 바꿔 볼 수 있다. 단원마다 사전 퀴즈와 학습 후 퀴즈로 전후를 비교하고, 푼 문제는 간격 반복 카드로 쌓여 다시, 어려움, 좋음, 쉬움 평가에 따라 복습 날짜가 정해진다. 진도와 복습 일정은 기기에 저장된다.',
+    useFor: '해석 보고서나 교재에 나오는 역학 용어와 기호를 뜻, 단위, 크기 감각까지 내 것으로 만들고 싶을 때',
+    category: '학습·해석',
+    tech: ['Vanilla JS', 'SVG', '간격 반복', 'PWA', 'Cloudflare Pages'],
+    live: 'https://mech-anki.pages.dev/',
+    thumbnail: 'mech-anki-cover.svg',
+    thumbnailAlt: '겹쳐진 두 장의 카드 가운데 앞 카드에 응력-변형률 곡선이 그려진 설명용 도형',
+    date: '2026-12',
+  },
+  {
     id: 'warpage-ccx-learn',
     title: 'Warpage 해석 학습',
     summary: 'DDR5 패키지가 리플로 온도에서 휘는 양을 CalculiX와 Abaqus로 푸는 과정을 배우는 앱.',
