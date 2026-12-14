@@ -24,6 +24,20 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'interior-sim',
+    title: '인테리어 3D 미리보기',
+    summary: '아파트 평면을 3D로 걸어 다니며 바닥, 벽, 주방, 조명 스타일을 갈아입혀 보는 앱.',
+    description:
+      '인테리어를 의뢰하기 전에 84㎡ 아파트를 3D로 만들어 스타일을 미리 입혀 보는 앱. 방 사이를 걸어 다니거나 위에서 내려다보며 바닥재, 벽 마감, 문과 창호, 주방 수납장과 상판, 가구 패브릭, 조명 색을 견본에서 골라 바꾼다. 화이트 우드, 재팬디, 모던 그레이 같은 스타일 샘플과 실제 시공사례를 본뜬 구성이 들어 있고, 발코니 확장과 주방 배치도 바꿔 볼 수 있다. 조명은 Blender Cycles로 낮과 실내등을 따로 구운 라이트맵을 섞어 시간대를 바꾼다. 마음에 드는 조합은 기기에 저장하고 내역을 복사해 상담에 쓸 수 있다. 폰에서는 용량을 줄인 경량 모드로 열린다. 치수와 향은 가정값이라 실제 시공 도면을 대신하지 않는다.',
+    useFor: '인테리어 상담 전에 원하는 분위기와 자재 조합을 눈으로 확인하고 정리하고 싶을 때',
+    category: '업무·생활',
+    tech: ['React Three Fiber', 'three.js', 'Blender', '라이트맵', 'Cloudflare Pages'],
+    live: 'https://interior-sim.pages.dev/',
+    thumbnail: 'interior-sim-cover.svg',
+    thumbnailAlt: '방이 나뉜 아파트 평면도 위에 소파, 침대와 걸어가는 경로를 그린 설명용 도형',
+    date: '2026-12',
+  },
+  {
     id: 'mech-anki',
     title: '재료역학 한입',
     summary: '응력, 변형률, CTE, 점탄성, 크리프 같은 해석 기초 용어를 짧은 레슨과 복습 카드로 익히는 앱.',

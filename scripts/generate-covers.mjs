@@ -42,6 +42,8 @@ covers['blr-ccx-learn'] = '<rect x="170" y="104" width="300" height="52" rx="6" 
 
 covers['mech-anki'] = '<rect x="250" y="84" width="230" height="150" rx="14" stroke="#354a5d"/><path d="M424 112h30m-30 22h18" stroke="#354a5d"/><rect x="160" y="126" width="230" height="150" rx="14" fill="#1d2935"/><path d="M192 250 226 178C258 166 300 158 360 156"/><g fill="#9ac7ef" stroke="none"><circle cx="226" cy="178" r="5.5"/><circle cx="360" cy="156" r="5.5"/></g><path d="M192 250h166" stroke="#354a5d"/>';
 
+covers['interior-sim'] = '<path d="M150 84h340v192H150z" fill="#1d2935"/><path d="M290 84v84m0 44v64M150 190h80m32 0h28M400 276v-70h90" stroke="#354a5d"/><path d="M290 168q22 2 22 22" stroke="#354a5d"/><path d="M330 84h120" stroke-width="7"/><rect x="322" y="112" width="104" height="34" rx="8"/><path d="M322 124h104" stroke="#354a5d"/><rect x="350" y="166" width="48" height="24" rx="4" stroke="#354a5d"/><rect x="170" y="104" width="62" height="64" rx="6"/><path d="M170 124h62" stroke="#354a5d"/><g fill="#9ac7ef" stroke="none"><circle cx="196" cy="232" r="5.5"/><circle cx="352" cy="236" r="5.5"/></g><path d="M196 232h156" stroke-dasharray="2 10"/>';
+
 await mkdir('public/thumbs', { recursive: true });
 for (const [id, drawing] of Object.entries(covers)) {
   await writeFile(`public/thumbs/${id}-cover.svg`, frame(drawing));
