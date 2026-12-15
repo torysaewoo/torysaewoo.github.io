@@ -44,6 +44,8 @@ covers['mech-anki'] = '<rect x="250" y="84" width="230" height="150" rx="14" str
 
 covers['interior-sim'] = '<path d="M150 84h340v192H150z" fill="#1d2935"/><path d="M290 84v84m0 44v64M150 190h80m32 0h28M400 276v-70h90" stroke="#354a5d"/><path d="M290 168q22 2 22 22" stroke="#354a5d"/><path d="M330 84h120" stroke-width="7"/><rect x="322" y="112" width="104" height="34" rx="8"/><path d="M322 124h104" stroke="#354a5d"/><rect x="350" y="166" width="48" height="24" rx="4" stroke="#354a5d"/><rect x="170" y="104" width="62" height="64" rx="6"/><path d="M170 124h62" stroke="#354a5d"/><g fill="#9ac7ef" stroke="none"><circle cx="196" cy="232" r="5.5"/><circle cx="352" cy="236" r="5.5"/></g><path d="M196 232h156" stroke-dasharray="2 10"/>';
 
+covers['fem-basics'] = '<path d="M150 112v136"/><path d="M150 128l-22 22m22 14-22 22m22 14-22 22m22 14-22 22" stroke="#354a5d"/><path d="M150 180h20l10-22 20 44 20-44 20 44 20-44 20 44 10-22h8"/><path d="M322 180h8l10-22 20 44 20-44 20 44 20-44 20 44 10-22h8"/><circle cx="310" cy="180" r="12" fill="#1d2935"/><circle cx="470" cy="180" r="12" fill="#1d2935"/><path d="M482 180h56m-14-12 14 12-14 12"/><path d="M310 228v26m160-26v26M310 254h160" stroke="#354a5d"/><g fill="#9ac7ef" stroke="none"><circle cx="310" cy="180" r="4.5"/><circle cx="470" cy="180" r="4.5"/></g>';
+
 await mkdir('public/thumbs', { recursive: true });
 for (const [id, drawing] of Object.entries(covers)) {
   await writeFile(`public/thumbs/${id}-cover.svg`, frame(drawing));
